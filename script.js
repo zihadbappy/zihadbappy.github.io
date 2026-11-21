@@ -13,8 +13,16 @@
     });
   }
 
+  const root = document.documentElement;
+
+  function updateProgress() {
+    const max = root.scrollHeight - window.innerHeight;
+    root.style.setProperty('--scroll', max > 0 ? Math.min(1, window.scrollY / max).toFixed(4) : 0);
+  }
+
   function update() {
     scheduled = false;
+    updateProgress();
     if (selected) return activate(selected);
     let current = sections[0];
     {
@@ -54,4 +62,23 @@
   window.addEventListener('scroll', schedule, {passive: true});
   window.addEventListener('resize', schedule);
   followHash();
+
+  // Fade sections up as they scroll into view. Sections already on screen at
+  // load are left alone (no flash), and nothing is hidden without JS or when
+  // the visitor prefers reduced motion.
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      });
+    }, {rootMargin: '0px 0px -8% 0px'});
+    document.querySelectorAll('.content-block').forEach(block => {
+      if (block.getBoundingClientRect().top < window.innerHeight) return;
+      block.classList.add('reveal');
+      observer.observe(block);
+    });
+  }
 })();

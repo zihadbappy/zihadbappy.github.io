@@ -37,12 +37,13 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="style.css?v=20260913-final">
-  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="style.css?v=20261121">
+  <script defer src="script.js?v=20261121"></script>
 </head>
 
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <main id="main" class="outline-shell" tabindex="-1">
 
@@ -59,27 +60,20 @@
         <a href="#section-experience">Experience</a>
         <a href="#section-education">Education</a>
         <a href="#section-research">Research</a>
-        <!-- <a href="#section-projects">Projects</a> -->
+        <a href="#section-projects">Projects</a>
+        <a href="#section-talks">Talks</a>
         <!-- <a href="#section-skills">Skills</a> -->
         <a href="#section-contact">Contact</a>
       </nav>
 
       <div class="resumes">
-        <a class="cta-primary" href="assets/professional-resume.pdf" download="Anower Zihad's Resume (Professional).pdf">
+        <a class="cta-primary" href="assets/anower-zihad-cv.pdf" download="Anower Zihad CV.pdf">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="7" width="18" height="14" rx="2" />
-            <path d="M8 7V4h8v3M3 12c5 4 13 4 18 0M12 12v5" />
+            <path class="icon-arrow" d="M12 4v11M7 10l5 5 5-5" />
+            <path d="M5 20h14" />
           </svg>
-          <strong>Professional résumé</strong>
-        </a>
-        <a class="cta-secondary" href="assets/academic-resume.pdf" download="Anower Zihad's Resume (Academic).pdf">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="m2 8 10-5 10 5-10 5L2 8Z" />
-            <path d="M6 10v6c3 3 9 3 12 0v-6M22 8v7" />
-          </svg>
-          <strong>Academic résumé</strong>
+          <strong>Download CV</strong>
         </a>
       </div>
     </aside>
@@ -90,8 +84,21 @@
         <div class="intro">
           <h1>Anower <span class="name-accent">H<span style="color: #245d9b;">.</span></span> Zihad</h1>
 
-          <p class="role"><b>DevOps Engineer   ·   AI Researcher</b></p>
-          <p class="header-email">
+          <p class="role"><b>Cloud &amp; ML Infrastructure Engineer   ·   AI Researcher</b></p>
+
+          <p class="quiet affiliation-line">M.S. in Computer Science @ Montclair State University · Research supervisor:
+            Prof. Dr. <a class="advisor-link" href="https://felixchaohuang.github.io/" target="_blank" rel="noopener">Chao Huang</a></p>
+
+          <div class="interests">
+            <span class="interests-label">Research interests</span>
+            <ul class="chips" aria-label="Research interests">
+              <li class="chip chip-soft">Distributed Deep Learning</li>
+              <li class="chip chip-soft">Beyond-Backpropagation Training</li>
+              <li class="chip chip-soft">Graph Neural Networks</li>
+            </ul>
+          </div>
+
+          <div class="header-links">
             <a class="email" href="mailto:zihadyeet@gmail.com">
               <span class="email-mark" aria-hidden="true">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
@@ -102,37 +109,39 @@
               </span>
               <span>zihadyeet@gmail.com</span>
             </a>
-          </p>
-
-          <p class="quiet">M.S. in Computer Science</p>
-          <p class="quiet"><b>Research Interests:</b> Distributed Deep Learning/AI, Beyond-Backpropagation Training, GNN</p>
-          <p class="quiet">Research Supervisor: Prof. Dr. <a class="advisor-link" href="https://felixchaohuang.github.io/" target="_blank" rel="noopener">Chao
-            Huang</a> @ Montclair State University</p>
+            <span class="header-links-divider" aria-hidden="true"></span>
+            <a class="icon-link" href="https://www.linkedin.com/in/anower-zihad" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <img class="icon brand-icon" src="assets/icons/linkedin.svg" alt="" width="18" height="18">
+            </a>
+            <a class="icon-link" href="https://scholar.google.com/citations?user=0By7tikAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+              <img class="icon brand-icon" src="assets/icons/google-scholar.svg" alt="" width="18" height="18">
+            </a>
+            <a class="icon-link" href="https://github.com/zihadbappy" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <img class="icon brand-icon" src="assets/icons/github.svg" alt="" width="18" height="18">
+            </a>
+          </div>
 
           <div class="resumes">
-            <a class="cta-primary" href="assets/professional-resume.pdf" download="Anower Zihad's Resume (Professional).pdf">
+            <a class="cta-primary" href="assets/anower-zihad-cv.pdf" download="Anower Zihad CV.pdf">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="7" width="18" height="14" rx="2" />
-                <path d="M8 7V4h8v3M3 12c5 4 13 4 18 0M12 12v5" />
+                <path class="icon-arrow" d="M12 4v11M7 10l5 5 5-5" />
+                <path d="M5 20h14" />
               </svg>
-              <strong>Professional resume</strong>
+              <strong>Download CV</strong>
             </a>
-          <a class="cta-secondary" href="assets/academic-resume.pdf" download="Anower Zihad's Resume (Academic).pdf">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m2 8 10-5 10 5-10 5L2 8Z" />
-              <path d="M6 10v6c3 3 9 3 12 0v-6M22 8v7" />
-            </svg>
-            <strong>Academic resume</strong>
-          </a>
-        </div>
+          </div>
         </div>
       </header>
 
       <section class="content-block" id="section-news">
         <h2>News</h2>
         <ol class="news">
+
+          <li>
+            <p class="news-headline"><span class="badge badge-new">New</span> Tackling Forgetting via Knowledge Distillation: A Case Study in Split Learning is accepted at <b>IEEE ICNC 2027</b>. See you in Hawaii!</p>
+            <p class="news-date">Nov 2026</p>
+          </li>
 
           <li>
             <p class="news-headline">Presented the paper Decoupled Split Learning via Auxiliary Loss at <b>ICCN Workshop at IEEE INFOCOM 2026</b>, Tokyo, Japan!</p>
@@ -188,36 +197,60 @@
               </div>
               <p class="record-date">Aug 2025 — Present</p>
             </div>
-            <h3>Research Assistant</h3>
+            <div class="position">
+            <div class="position-heading">
+              <h3>Research Assistant</h3>
+              <p class="position-date">Aug 2025 — Present</p>
+            </div>
             <ul class="description-list">
-              <li>Design experiments in <strong>beyond-backpropagation</strong> and <strong>distributed deep
-                  learning</strong>, investigating split learning, auxiliary losses, and graph neural networks (GNNs)
-              </li>
-              <li>Implement learning methods and training pipelines in <strong>PyTorch</strong>; run GPU experiments on
-                university high-performance computing (HPC) systems across image-classification and graph-learning
-                benchmarks</li>
+              <li>Built <strong>Decoupled Split Learning</strong>, a privacy-preserving distributed training method that
+                cuts client–server traffic by 50% and peak memory by up to 58% at comparable accuracy (first-author
+                paper, IEEE INFOCOM 2026 workshop); later deployed on Kubernetes in
+                <a href="https://github.com/zihadbappy/kubesplit" target="_blank" rel="noopener">KubeSplit</a>.</li>
+              <li>Ran 500+ <strong>PyTorch</strong> experiments across 3 projects (Decoupled Split Learning, zeroth-order
+                training, backprop-free GNNs) on a <strong>Slurm</strong>-managed HPC cluster, scaling jobs to all 24
+                NVIDIA A100 GPUs.</li>
+              <li>Co-authored 3 more papers on zeroth-order training, knowledge distillation and AI in education:
+                1 accepted at <strong>IEEE ICNC 2027</strong>, 2 under review (1 as first author).</li>
             </ul>
+            </div>
+
+            <div class="position">
+            <div class="position-heading">
+              <h3>Graduate Assistant</h3>
+              <p class="position-date">Aug 2025 — Jul 2026</p>
+            </div>
+            <ul class="description-list">
+              <li>Mentored 160+ students per semester in the School of Computing on software development through
+                tutoring, code review and grading.</li>
+            </ul>
+            </div>
           </article>
 
           <article class="entry">
             <div class="record-heading">
               <div>
                 <p class="institution">TS4U LLC</p>
-                <p class="location">Warren, Michigan</p>
+                <p class="location">Warren, Michigan (Remote)</p>
               </div>
               <p class="record-date">Dec 2022 — Apr 2024</p>
             </div>
             <h3>DevOps Engineer</h3>
             <ul class="description-list">
-              <li>Deployed and monitored production microservices on AWS with <strong>Docker</strong> and
-                <strong>Kubernetes</strong>; managed cloud networking, compute, storage, databases, and access controls.
-              </li>
-              <li>Automated infrastructure provisioning with <strong>Terraform</strong> and <strong>Ansible</strong>,
-                reducing provisioning time by 30%.</li>
-              <li>Implemented CI/CD workflows with <strong>GitLab CI/CD</strong>, <strong>Jenkins</strong>, and
-                <strong>GitOps</strong>; integrated <strong>Prometheus, Grafana,</strong> and <strong>EFK</strong>
-                monitoring and logging to support troubleshooting.
-              </li>
+              <li>Owned the <strong>AWS</strong> infrastructure (EC2, Lambda, VPC, RDS, S3, IAM) for an LMS serving
+                ~3,000 users, plus an e-commerce platform and a project management app, across dev, staging and
+                production.</li>
+              <li>Ran the apps as <strong>Docker</strong> microservices on <strong>Kubernetes (EKS)</strong>, packaged
+                with <strong>Helm</strong> and isolated by namespace per environment, with rolling updates and
+                Horizontal Pod Autoscaling.</li>
+              <li>Automated provisioning with <strong>Terraform</strong> modules and <strong>Ansible</strong> playbooks
+                reused across applications, so any environment could be rebuilt from code in under 20 minutes with no
+                configuration drift.</li>
+              <li>Replaced manual deploys with <strong>GitLab CI/CD</strong> and <strong>Argo CD</strong> (GitOps)
+                pipelines, enabling multiple releases a day with one-step Git-revert rollbacks.</li>
+              <li>Set up <strong>Prometheus</strong>, <strong>Grafana</strong> and <strong>EFK</strong>, giving the
+                team per-service dashboards and centralized logs in Kibana to trace issues across services instead of
+                pod by pod.</li>
             </ul>
           </article>
 
@@ -231,7 +264,7 @@
           <article>
             <div class="record-heading">
               <div>
-                <h3>Master of Computer Science</h3>
+                <h3>Master of Science in Computer Science</h3>
                 <p class="institution">Montclair State University</p>
               </div>
               <div class="education-meta">
@@ -244,7 +277,7 @@
           <article>
             <div class="record-heading">
               <div>
-                <h3>Bachelor of Computer Science and Engineering</h3>
+                <h3>Bachelor of Science in Computer Science and Engineering</h3>
                 <p class="institution">Chittagong Independent University</p>
               </div>
               <div class="education-meta">
@@ -264,41 +297,42 @@
           <li>
             <article>
               <div class="record-heading">
-                <h3>
-                  <a href="https://arxiv.org/abs/2601.19261" target="_blank" rel="noopener">Decoupled Split Learning via
-                    Auxiliary <span class="paper-tail">Loss
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <rect x="7" y="3" width="14" height="16" rx="2" />
-                      <path d="M3 7v12a2 2 0 0 0 2 2h12M11 8h6M11 12h6" />
-                    </svg></span>
-                  </a>
-                </h3>
-                <p class="meta">Workshop presentation · 2026</p>
+                <h3>Tackling Forgetting via Knowledge Distillation: A Case Study in Split Learning</h3>
+                <p class="meta"><span class="badge badge-accepted">Accepted</span></p>
               </div>
-              <p><strong>Anower Zihad</strong>, Felix Owino, Ming Tang, Chao Huang</p>
-              <p>Presented at the ICCN Workshop, IEEE INFOCOM 2026 · Tokyo, Japan. Available manuscript:
-                arXiv:2601.19261.</p>
+              <p>Thoop-hom Supannopaj*, Benjamin Qin*, <strong>Anower Zihad</strong>, Andrew Taggart, Chao Huang</p>
+              <p><span class="venue">IEEE ICNC 2027</span> · Honolulu, Hawaii, USA · to appear. Uses knowledge
+                distillation to mitigate forgetting in split learning.</p>
+              <p class="footnote">*Equal contribution.</p>
             </article>
           </li>
 
           <li>
             <article>
               <div class="record-heading">
-                <h3>
-                  <a href="https://ieeexplore.ieee.org/document/10055592" target="_blank" rel="noopener">Bangla Fake
-                    News Detection using Machine Learning, Deep Learning and Transformer <span class="paper-tail">Models
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <rect x="7" y="3" width="14" height="16" rx="2" />
-                      <path d="M3 7v12a2 2 0 0 0 2 2h12M11 8h6M11 12h6" />
-                    </svg></span>
-                  </a>
-                </h3>
-                <p class="meta">Conference paper · 2022</p>
+                <h3><a href="https://arxiv.org/abs/2601.19261" target="_blank" rel="noopener">Decoupled Split Learning via Auxiliary Loss</a></h3>
+                <p class="meta"><span class="badge badge-published">Published</span></p>
+              </div>
+              <p><strong>Anower Zihad</strong>, Felix Owino, Ming Tang, Chao Huang</p>
+              <p><span class="venue">ICCN Workshop, IEEE INFOCOM 2026</span> · Tokyo, Japan</p>
+              <p class="paper-links">
+                <a class="pill" href="https://arxiv.org/abs/2601.19261" target="_blank" rel="noopener">arXiv</a>
+                <a class="pill" href="https://arxiv.org/pdf/2601.19261" target="_blank" rel="noopener">PDF</a>
+              </p>
+            </article>
+          </li>
+
+          <li>
+            <article>
+              <div class="record-heading">
+                <h3><a href="https://ieeexplore.ieee.org/document/10055592" target="_blank" rel="noopener">Bangla Fake News Detection using Machine Learning, Deep Learning and Transformer Models</a></h3>
+                <p class="meta"><span class="badge badge-published">Published</span></p>
               </div>
               <p>Risul Islam Rasel, <strong>Anower Hossen Zihad</strong>, et al.</p>
-              <p>IEEE ICCIT 2022 · pp. 959–964</p>
+              <p><span class="venue">IEEE ICCIT 2022</span> · Cox’s Bazar, Bangladesh · pp. 959–964</p>
+              <p class="paper-links">
+                <a class="pill" href="https://ieeexplore.ieee.org/document/10055592" target="_blank" rel="noopener">IEEE Xplore</a>
+              </p>
             </article>
           </li>
 
@@ -306,19 +340,11 @@
             <article>
               <div class="record-heading">
                 <h3>The Cost of Sequentiality in Zeroth-Order Split Learning</h3>
-                <p class="meta">Under review · AISTATS 2027 · Montreal, Canada </p>
+                <p class="meta"><span class="badge badge-review">Under review</span></p>
               </div>
-              <p>Analyze zeroth-order split learning convergence, separating reducible query noise from errors caused by sequential, heterogeneous updates.</p>
-            </article>
-          </li>
-
-          <li>
-            <article>
-              <div class="record-heading">
-                <h3>Tackling Forgetting via Knowledge Distillation: A Case Study in Split Learning</h3>
-                <p class="meta">Under review · IEEE ICNC 2027 · Honolulu, Hawaii, USA</p>
-              </div>
-              <p>Knowledge distillation and forgetting in split learning.</p>
+              <p><strong>Anower Zihad</strong>, Chao Huang</p>
+              <p><span class="venue">AISTATS 2027</span> · Montréal, Canada. Analyze zeroth-order split learning
+                convergence, separating reducible query noise from errors caused by sequential, heterogeneous updates.</p>
             </article>
           </li>
 
@@ -326,63 +352,42 @@
             <article>
               <div class="record-heading">
                 <h3>Verify to Certify: Advisor Audits and Recommendation Letters in the Age of LLMs</h3>
-                <p class="meta">Under review · ACM TRUST 2027, Washington, DC, USA</p>
+                <p class="meta"><span class="badge badge-review">Under review</span></p>
               </div>
-              <p>Model how research advisors must adapt audits, rewards, and recommendation letters to prevent LLMs from eroding student skill development..</p>
-            </article>
-          </li>
-
-          <li>
-            <article>
-              <div class="record-heading">
-                <h3>Split Learning of GNN in a Beyond-Backpropagation Framework</h3>
-                <p class="meta">Under Review · IEEE ICC 2027, Washington, USA</p>
-              </div>
-              <p>An extended study of the auxiliary-loss split-learning work, exploring graph neural networks and
-                training beyond backpropagation.</p>
+              <p>Chao Huang, <strong>Anower Zihad</strong>, Chenyu Wang</p>
+              <p><span class="venue">ACM TRUST 2027</span> · Washington, DC, USA. Model how research advisors must adapt
+                audits, rewards, and recommendation letters to prevent LLMs from eroding student skill development.</p>
             </article>
           </li>
 
         </ol>
       </section>
 
-      <!-- projects: hidden
       <section class="content-block" id="section-projects">
         <h2>Projects</h2>
-        <ol class="cards projects">
-          <li>
-            <article>
-              <div class="record-heading">
-                <h3>
-                  <a href="https://github.com/zihadbappy/urbanbangla" target="_blank" rel="noopener">
-                    <span>Urban Bangla</span>
-                    <img class="icon brand-icon" src="assets/icons/github.svg" alt="" aria-hidden="true" width="18" height="18">
-                  </a>
-                </h3>
-                <p class="tags">Python · Flask · MongoDB · REST APIs</p>
-              </div>
-              <p class="project-summary">A community dictionary for modern Bengali words.</p>
-              <p class="project-details"><strong>Features:</strong> Google sign-in, word submissions, search, voting, and pagination.</p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <div class="record-heading">
-                <h3>
-                  <a href="https://github.com/zihadbappy/WebRTC-VidChat" target="_blank" rel="noopener">
-                    <span>WebRTC Video Chat</span>
-                    <img class="icon brand-icon" src="assets/icons/github.svg" alt="" aria-hidden="true" width="18" height="18">
-                  </a>
-                </h3>
-                <p class="tags">JavaScript · Node.js · Express · PeerJS · WebRTC</p>
-              </div>
-              <p class="project-summary">Room-based, peer-to-peer video chat in the browser.</p>
-              <p class="project-details"><strong>Infrastructure:</strong> WebRTC with a TURN relay hosted on AWS EC2.</p>
-            </article>
-          </li>
-        </ol>
+        <div class="projects">
+          <article>
+            <div class="record-heading">
+              <h3>
+                <a href="https://github.com/zihadbappy/kubesplit" target="_blank" rel="noopener">
+                  <span>KubeSplit: Split-Learning Platform on Kubernetes</span>
+                  <img class="icon brand-icon" src="assets/icons/github.svg" alt="" aria-hidden="true" width="18" height="18">
+                </a>
+              </h3>
+              <p class="record-date">2026</p>
+            </div>
+            <p class="tags">PyTorch · gRPC · GKE · Helm · Terraform · Prometheus · Grafana · GitHub Actions</p>
+            <p class="project-summary">Deployed split learning as Kubernetes workloads (gRPC server, 4 PyTorch clients, Helm chart)
+              on a GKE Spot cluster provisioned with <strong>Terraform</strong>, keeping raw client data local.</p>
+            <ul class="description-list">
+              <li>Decoupled training cut round time by 36% at 100 ms latency and halved network traffic at comparable
+                accuracy versus standard split learning.</li>
+              <li>Fault-tested with pod kills under <strong>Prometheus</strong>/<strong>Grafana</strong>: faster
+                reconnects halved rejoin time (25.4 s → 12.3 s) and checkpointing cut lost rounds from 3 to 0.</li>
+            </ul>
+          </article>
+        </div>
       </section>
-      -->
 
       <!-- skills: hidden
       <section class="content-block" id="section-skills">
@@ -407,6 +412,36 @@
         </div>
       </section>
       -->
+
+      <section class="content-block" id="section-talks">
+        <h2>Talks</h2>
+        <ul class="talks">
+          <li>
+            <svg class="icon talk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="3" width="6" height="11" rx="3" />
+              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+            </svg>
+            <div>
+              <p class="talk-title"><a href="https://arxiv.org/abs/2601.19261" target="_blank" rel="noopener">Decoupled Split Learning via Auxiliary Loss</a></p>
+              <p class="talk-venue">ICCN Workshop, IEEE INFOCOM 2026 · Tokyo, Japan</p>
+            </div>
+            <p class="talk-date">May 2026</p>
+          </li>
+          <li>
+            <svg class="icon talk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="3" width="6" height="11" rx="3" />
+              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+            </svg>
+            <div>
+              <p class="talk-title"><a href="https://ieeexplore.ieee.org/document/10055592" target="_blank" rel="noopener">Bangla Fake News Detection</a></p>
+              <p class="talk-venue">IEEE ICCIT 2022 · Cox’s Bazar, Bangladesh</p>
+            </div>
+            <p class="talk-date">Dec 2022</p>
+          </li>
+        </ul>
+      </section>
 
       <section class="content-block" id="section-contact">
         <h2>Contact</h2>

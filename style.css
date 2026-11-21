@@ -581,7 +581,19 @@ ol.news > li:hover::before { color: var(--accent); }
   background: var(--secondary);
   color: #fff;
 }
-.badge-accepted { background: var(--accent); color: #fff; }
+/* Status hierarchy: Published (solid blue + check) is the strongest,
+   Accepted (solid burgundy + pulsing dot) is fresh news, Under review
+   (neutral outline + hollow ring) stays quiet. */
+.badge-published { background: var(--accent); color: #fff; }
+.badge-published::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 6.5l2.3 2.3L9.5 3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 6.5l2.3 2.3L9.5 3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.badge-accepted { background: var(--secondary); color: #fff; }
 .badge-accepted::before {
   content: "";
   width: 6px;
@@ -590,8 +602,14 @@ ol.news > li:hover::before { color: var(--accent); }
   background: #fff;
   animation: pulse 1.8s ease-in-out infinite;
 }
-.badge-published { background: var(--accent-wash); color: var(--accent-deep); }
-.badge-review { border-color: var(--secondary-soft); background: var(--surface); color: var(--secondary-ink); }
+.badge-review { border-color: var(--rule); background: var(--surface); color: var(--ink-soft); }
+.badge-review::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
 
 .news-headline { margin: 0; line-height: 1.5; color: var(--ink); }
 
